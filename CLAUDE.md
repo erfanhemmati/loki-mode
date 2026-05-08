@@ -52,7 +52,9 @@ skills/                     # On-demand skill modules (v3.0 architecture)
   patterns-advanced.md      # OptiMind, k8s-valkey, Constitutional AI
   parallel-workflows.md     # Git worktrees, parallel streams, auto-merge
   github-integration.md     # GitHub issue import, PR creation, notifications
-references/                 # Detailed documentation (21 files)
+  php.md                    # Modern PHP 8.x: PSR, Composer, PHPStan, Pest, security
+  laravel.md                # Laravel 11/12: Eloquent, queues, Sanctum, Octane, testing
+references/                 # Detailed documentation (22 files)
   legacy-healing-patterns.md # Amazon AGI Lab: friction, adapters, archaeology
   openai-patterns.md        # OpenAI Agents SDK: guardrails, tripwires, handoffs
   lab-research-patterns.md  # DeepMind + Anthropic: Constitutional AI, debate
@@ -73,6 +75,7 @@ references/                 # Detailed documentation (21 files)
   cursor-learnings.md       # Cursor scaling patterns
   prompt-repetition.md      # Haiku prompt optimization
   agents.md                 # Agent dispatch patterns
+  php-laravel-patterns.md   # PHP/Laravel deep recipes: hexagonal, multi-tenant, deployment
 events/                     # Unified Event Bus (v5.17.0)
   bus.py                    # Python event bus
   bus.ts                    # TypeScript event bus

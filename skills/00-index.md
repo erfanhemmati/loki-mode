@@ -11,6 +11,7 @@
 > - `references/tool-orchestration.md` - NVIDIA ToolOrchestra efficiency metrics
 > - `references/quality-control.md` - Code review and guardrails
 > - `references/magic-rarv-integration.md` - Autonomous magic generation in RARV-C cycle
+> - `references/php-laravel-patterns.md` - PHP/Laravel architecture, queues, multi-tenancy, deployment
 
 ## Module Selection Rules
 
@@ -35,6 +36,8 @@
 | Legacy healing, modernization, archaeology | `healing.md` |
 | Plan deepening, knowledge extraction | `compound-learning.md` |
 | Managed Agents memory, multiagent council, flag hierarchy | `memory.md` |
+| Writing or reviewing PHP code (any framework) | `php.md` |
+| Laravel apps, Eloquent, queues, Sanctum, Octane | `php.md` + `laravel.md` |
 
 ## Module Descriptions
 
@@ -164,6 +167,28 @@
 - Provider selection via CLI flag or environment variable
 - Model tier mapping (planning/development/fast)
 - Degraded mode limitations and behavior
+
+### php.md
+**When:** Writing or reviewing any PHP code (vanilla, package, or framework)
+- PHP 8.1-8.4 modern language features (enums, readonly, attributes, match)
+- PSR-1/4/12 standards and Composer discipline
+- Static analysis with PHPStan/Psalm (level burn-down workflow)
+- Pest/PHPUnit testing with mutation testing (Infection)
+- Security primitives: passwords, CSPRNG, prepared statements, output escaping
+- php.ini production settings, OPcache, PHP-FPM tuning
+- Anti-patterns to reject in code review
+
+### laravel.md
+**When:** Working on a Laravel 11.x or 12.x application or package
+- Streamlined skeleton (`bootstrap/app.php` kernel)
+- Eloquent rules: strict mode, casts, eager loading, scopes, relationships
+- FormRequest validation -> typed DTOs -> action classes
+- Policies and authorization, route-model binding
+- Auth choice matrix (Sanctum, Passport, Breeze, Jetstream, Fortify)
+- Queues, Horizon, idempotent jobs, batching, worker safety
+- Testing with Pest Laravel plugin, Larastan, parallel runs
+- Octane / FrankenPHP, caching, deployment workflow
+- Pair with `php.md` (always required) and `references/php-laravel-patterns.md` (deeper recipes)
 
 ## How to Load
 
